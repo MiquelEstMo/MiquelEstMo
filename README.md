@@ -42,7 +42,7 @@
 
 ---
 
-### 🎯 Projectes destacats
+### 🎯 Projecte destacat
 
 <p align="center">
   <a href="https://github.com/MiquelEstMo/Audio-Analyzer">
@@ -56,11 +56,13 @@ Aplicació web feta amb **Python** i **Streamlit** que s'executa al teu ordinado
 - ✂️ Retalla cada àudio i ajusta el rang de freqüències, el suavitzat i les escales
 - 📄 Exporta un informe en PDF, imatges PNG o l'àudio retallat en WAV
 
+<!-- Ocult: esborra aquesta línia i la de tancament per tornar-lo a mostrar
 <p align="center">
   <a href="https://github.com/MiquelEstMo/Audio-Visualizer">
     <img src="assets/project.svg" width="100%" alt="Audio-Visualizer"/>
   </a>
 </p>
+-->
 
 ---
 
