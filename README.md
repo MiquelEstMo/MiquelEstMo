@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MiquelEstMo/MiquelEstMo/main/assets/header.svg" width="100%" alt="Miquel Estruch · Estudiant d'Enginyeria en Sistemes Audiovisuals · UPF"/>
+  <img src="assets/header.svg" width="100%" alt="Miquel Estruch · Estudiant d'Enginyeria en Sistemes Audiovisuals · UPF"/>
 </p>
 
 <p align="center">
@@ -8,8 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miquel-estruch-morais/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&labelColor=1a1a2e" alt="LinkedIn"/></a>
-  <a href="https://github.com/MiquelEstMo"><img src="https://img.shields.io/badge/GitHub-2ea44f?style=flat&logo=github&logoColor=white&labelColor=1a1a2e" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=MiquelEstMo&color=1DB954&style=flat&label=Visites+al+perfil&labelColor=1a1a2e" />
+  <img src="https://komarev.com/ghpvc/?username=MiquelEstMo&color=1DB954&style=flat&label=Visites+al+perfil&labelColor=1a1a2e" alt="Visites al perfil"/>
 </p>
 
 ---
@@ -18,7 +17,7 @@
 
 - 🎓 Estudio **Enginyeria en Sistemes Audiovisuals** a la **UPF**
 - 🎶 M'apassiona l'**àudio**, el **processament de senyal** i tot el relacionat amb el so
-- 🛠️ Actualment explorant projectes de processat i visualització d'àudio
+- 🛠️ Actualment explorant projectes de processament i visualització d'àudio
 - 🌱 Aprenent constantment noves eines i tècniques d'àudio digital
 - ☁️ M'interessa també el cloud
 - 📫 Contacta'm per [LinkedIn](https://www.linkedin.com/in/miquel-estruch-morais/)
@@ -43,11 +42,23 @@
 
 ---
 
-### 🎯 Projecte destacat
+### 🎯 Projectes destacats
+
+<p align="center">
+  <a href="https://github.com/MiquelEstMo/Audio-Analyzer">
+    <img src="assets/analyzer.svg" width="100%" alt="Audio-Analyzer"/>
+  </a>
+</p>
+
+Aplicació web feta amb **Python** i **Streamlit** que s'executa al teu ordinador, sense pujar els àudios enlloc:
+
+- 📈 Compara els espectres de fins a quatre fitxers en una sola gràfica
+- ✂️ Retalla cada àudio i ajusta el rang de freqüències, el suavitzat i les escales
+- 📄 Exporta un informe en PDF, imatges PNG o l'àudio retallat en WAV
 
 <p align="center">
   <a href="https://github.com/MiquelEstMo/Audio-Visualizer">
-    <img src="https://raw.githubusercontent.com/MiquelEstMo/MiquelEstMo/main/assets/project.svg" width="100%" alt="Audio-Visualizer"/>
+    <img src="assets/project.svg" width="100%" alt="Audio-Visualizer"/>
   </a>
 </p>
 
@@ -56,12 +67,12 @@
 ### 📊 Estadístiques de GitHub
 
 <p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=MiquelEstMo&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&icon_color=1DB954&title_color=0A66C2&count_private=true" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MiquelEstMo&layout=donut-vertical&theme=tokyonight&hide_border=true&border_radius=10&icon_color=1DB954&title_color=0A66C2" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=MiquelEstMo&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&icon_color=1DB954&title_color=0A66C2&count_private=true" alt="Estadístiques de GitHub de Miquel"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MiquelEstMo&layout=donut-vertical&theme=tokyonight&hide_border=true&border_radius=10&icon_color=1DB954&title_color=0A66C2" alt="Llenguatges més utilitzats"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MiquelEstMo&theme=tokyonight&hide_border=true&border_radius=10&ring=1DB954&fire=0A66C2" />
+  <img src="https://streak-stats.demolab.com/?user=MiquelEstMo&theme=tokyonight&hide_border=true&border_radius=10&ring=1DB954&fire=0A66C2" alt="Ratxa de contribucions"/>
 </p>
 
 ---
@@ -71,5 +82,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MiquelEstMo/MiquelEstMo/main/assets/footer.svg" width="100%" alt="Sempre obert a col·laborar en projectes d'àudio"/>
+  <img src="assets/footer.svg" width="100%" alt="Sempre obert a col·laborar en projectes d'àudio"/>
 </p>
